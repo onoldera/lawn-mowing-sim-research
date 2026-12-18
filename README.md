@@ -4,6 +4,8 @@ Research notes on what to add to a lawn mowing simulator being built in **Unity 
 
 > These notes were written without seeing the game's code or builds. Treat them as a menu, not a spec: skip what the game already has, and drop anything that clashes with its design.
 
+**New:** [deeper-improvements.md](deeper-improvements.md) is a second, deeper research round. It covers player feedback on 2025–2026 games such as Lawn Mowing Simulator 2 and PowerWash Simulator 2, research on game feel and retention, Unity 6 tools for grass, mowers and engine audio, and real turf-care practice, and it ends in a ranked 15-step build order. Where it differs from the files below (for example a finer 10 cm lawn grid, par times as personal bests rather than pay, and camera bob off by default), it's the newer advice.
+
 ## Start here: features ranked by impact
 
 | # | Feature | Why it matters | Effort | Details |
@@ -46,6 +48,7 @@ Research notes on what to add to a lawn mowing simulator being built in **Unity 
 | [progression.md](progression.md) | Mower types and handling, upgrades, tools, upkeep, money and pacing, locations, data setup |
 | [polish.md](polish.md) | Game feel, sound, menus, saving, cameras, the look (with a six-question check), atmosphere, accessibility |
 | [similar-games.md](similar-games.md) | What PowerWash Simulator, Lawn Mowing Simulator and others do well, what to avoid, and real lawn-care facts |
+| [deeper-improvements.md](deeper-improvements.md) | The second research round: why feel beats grass tech, how to design endings and returns, turf science as skill, a Unity 6 grass and mower architecture, and a ranked build order |
 
 Each file ends with **starter prompts**: short task descriptions you can hand to an AI coding assistant or use as to-do items.
 

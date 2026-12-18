@@ -85,7 +85,7 @@ Each of these has a fix in this research: [core-loop.md](core-loop.md), [progres
 
 ## New arrivals: the genre is getting busier
 
-- **Lawn Mowing Simulator 2** came out on 23 September 2026. It moves to a USA setting, with rebuilt grass and leaf-blowing contracts ([Gematsu](https://www.gematsu.com/2026/09/lawn-mowing-simulator-2-launches-september-23), [Back2Gaming](https://www.back2gaming.com/games/lawn-mowing-simulator-2-launches-on-pc-ps5-and-xbox-series-xs-for-29-99-with-a-new-usa-setting/)). It sits at Mixed on Steam, about 45% positive ([Steam](https://store.steampowered.com/app/3831210/Lawn_Mowing_Simulator_2/)).
+- **Lawn Mowing Simulator 2** came out on 23 September 2026. It moves to a USA setting, with rebuilt grass and leaf-blowing contracts ([Gematsu](https://www.gematsu.com/2026/09/lawn-mowing-simulator-2-launches-september-23), [Back2Gaming](https://www.back2gaming.com/games/lawn-mowing-simulator-2-launches-on-pc-ps5-and-xbox-series-xs-for-29-99-with-a-new-usa-setting/)). It sits at Mixed on Steam, 47% positive across 219 reviews on 18 December 2026 ([Steam](https://store.steampowered.com/app/3831210/Lawn_Mowing_Simulator_2/)). [deeper-improvements.md](deeper-improvements.md) looks at why.
 - **Lawn Care Simulator** (Steam, 2026) sells stripes and "elaborate patterns" as its creative goal ([Steam](https://store.steampowered.com/app/3859750/Lawn_Care_Simulator)).
 
 **What this means:** mowing alone isn't a unique hook anymore. The best chances to stand out are the things players complain about elsewhere:
