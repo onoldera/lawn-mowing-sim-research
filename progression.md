@@ -33,6 +33,7 @@ The widths are ballpark figures to tune for fun, not specifications.
 - **Zero-turn:** each lever drives one rear wheel. Forward speed = the average of the two levers, and turning = their difference. On a gamepad that's the two sticks' vertical axes. Offer a **Simple** control scheme too, which maps WASD or one stick onto the two levers automatically.
 - **Robot mower:** no driving. The player places boundary points and it bounces around randomly at first. An upgrade switches it to neat straight passes, which means stripes.
 - **Shared rules:** tall or wet grass bogs the engine (slower, lower pitch). Engaging the blade is its own input. The cut height setting is always reachable.
+- **Cruise control or a speed limiter:** holding a steady speed on a keyboard is hard, and Lawn Mowing Simulator players asked for exactly this ([similar-games.md](similar-games.md)).
 
 **How:** for slow vehicles like mowers, a simple custom controller (raycasts to follow the ground, plus hand-tuned acceleration and turning) is usually easier to make feel good than a full wheel-physics setup. Keep the tuning numbers on the mower's data asset (section 8), so each mower is just a different set of numbers.
 
@@ -53,7 +54,7 @@ The widths are ballpark figures to tune for fun, not specifications.
 
 ## 4. Tools add new things to do
 
-Add these as content once the core loop works. Each one is a small loop of its own, with its own progress %.
+Add these as content once the core loop works. Each one is a small loop of its own, with its own progress %. Lawn Mowing Simulator players asked for trimmers and push mowers, so both are worth having ([similar-games.md](similar-games.md)).
 
 - **String trimmer:** for edges, fence lines and around trees and posts, where mowers can't reach. Gives briefs an "edges trimmed" requirement.
 - **Edger:** a crisp line along driveways and paths. One of the most satisfying straight lines in the game.

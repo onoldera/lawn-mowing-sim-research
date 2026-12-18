@@ -129,7 +129,7 @@ Notes:
 
 **Why:** It's the look people picture when they think of a mowed lawn, and it rewards driving straight lines. Players will start making patterns on their own.
 
-**How it works in reality:** Mowing bends the grass blades in the direction the mower travels, and blades leaning *away* from you reflect more light and look lighter, while blades leaning *toward* you look darker. A roller behind the deck (a "striping kit") bends them further and makes the stripes stronger.
+**How it works in reality:** mowing bends the grass blades in the direction the mower travels. Blades leaning *away* from you look lighter, and blades leaning *toward* you look darker, because of how much of each leaf catches the light. Taller grass and a roller behind the deck make the effect stronger ([source](similar-games.md#real-lawns)).
 
 **How in the shader:**
 - Lean each blade along the stored mowing direction.

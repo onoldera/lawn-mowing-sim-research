@@ -16,7 +16,7 @@ Unity's game-craft guidance says to close this loop before adding content: one v
 
 **What:** The HUD shows the job's goal the moment the job starts, for example `Front lawn: 0% of 95%`. Big lawns are split into named zones (Front, Back, Side strip, Around the pool), each with its own small progress bar.
 
-**Why:** A goal the player has to guess at is a missing goal. Zones turn one long grind into several small wins. PowerWash Simulator works the same way: every part you finish gets its own small celebration, so a long job keeps paying out.
+**Why:** A goal the player has to guess at is a missing goal. Zones turn one long grind into several small wins. PowerWash Simulator works the same way: every part you finish gets a chime and a flash, so a long job keeps paying out.
 
 **How:**
 - Give each lawn a coverage grid (see [grass-tech.md](grass-tech.md)). Coverage = cut cells ÷ mowable cells.
@@ -32,7 +32,7 @@ Unity's game-craft guidance says to close this loop before adding content: one v
 - **Finder:** a button that makes all uncut grass pulse in a bright, high-contrast color (magenta or yellow) for about 2 seconds, plus an arrow toward the nearest uncut patch.
 - **Auto-tidy:** once a lawn passes about 97%, leftover specks smaller than the mower deck get cut automatically with a quick sweep effect.
 
-**Why:** Hunting the whole lawn for one missed tuft is the classic frustration of this genre. Telling cut green from uncut green is also hard for colorblind players, so the highlight doubles as an accessibility feature.
+**Why:** Hunting the whole lawn for one missed tuft is the classic frustration of this genre. Reviewers called out the hunt for the last uncut patches in Lawn Mowing Simulator, whose uncut-grass view only works while you're stopped. PowerWash Simulator lights up the remaining dirt at the press of a button, and its sequel marks leftovers automatically near the end of a job ([similar-games.md](similar-games.md)). Telling cut green from uncut green is also hard for colorblind players, so the highlight doubles as an accessibility feature. Offer several highlight colors; PowerWash Simulator has seven.
 
 **How:**
 - The grass shader already reads the cut mask, so the highlight can be one global shader value that tints uncut grass. No extra objects needed.
@@ -69,6 +69,7 @@ Optional and very satisfying: a **before/after slider**. Capture a top-down pict
 **What:** Ways to do a job *worse* without failing it:
 - a time bonus for finishing under par
 - penalties for trampled flowerbeds, broken gnomes or hit sprinkler heads
+- torn turf from spinning on the spot or turning hard, especially on wet grass, where it leaves skid marks
 - fuel or battery running low far from the van
 - a weather window ("rain is coming at 3 pm")
 

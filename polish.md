@@ -64,7 +64,7 @@ Unity's guidance: a game that starts straight in gameplay reads as a demo. The m
   - Put everything in one `SaveData` class and write it as JSON to `Application.persistentDataPath`.
   - Add a `version` number, so that older saves can be upgraded when the format changes.
   - Write to a temporary file first, then replace the old save. A crash halfway through saving then can't corrupt it.
-- **When:** after every job, and when quitting.
+- **When:** after every job, when quitting, and during long jobs. The coverage grid makes saving mid-job easy, and Lawn Mowing Simulator was criticized for not allowing it ([similar-games.md](similar-games.md)).
 
 ## 5. Cameras
 
@@ -115,16 +115,16 @@ Use Cinemachine (version 3 on Unity 6) rather than a hand-made camera:
 ## 7. Atmosphere
 
 - **Time of day:** jobs scheduled from the early-morning dew to the golden hour.
-- **Weather:** rain makes grass wet, so it clumps, mowers slip and the cut is worse. Players postpone or accept a lower score. Wind sways the grass; an overcast sky flattens the light.
+- **Weather:** rain makes grass wet, so it clumps, mowers slip and the cut is worse. Players postpone or accept a lower score. Wind sways the grass; an overcast sky flattens the light. Make sure rain matters: a common complaint about Lawn Mowing Simulator is that rain doesn't change how grass cuts. Sharp turns on wet grass can leave skid marks.
 - **Seasons** (later): a spring growth spurt, summer drought (don't cut short!), autumn leaves for the leaf blower, a winter break.
 - **Life:**
-  - Birds land behind the mower to pick at the fresh-cut lawn. Real birds do this, and it's cheap to fake with a few birds hopping onto recently cut cells.
+  - Birds land behind the mower to pick at the fresh-cut lawn. Some real birds, such as cattle egrets, follow mowers to catch the insects they stir up. It's cheap to fake with a few birds hopping onto recently cut cells.
   - Butterflies over long grass, neighbors waving, a dog chasing the mower.
 - **Dew:** on morning jobs, footprints and wheel tracks show up dark in the dew. A lovely small detail.
 
 ## 8. Accessibility
 
-- A **"show uncut grass" overlay** in a high-contrast color, because cut and uncut green can be hard to tell apart.
+- A **"show uncut grass" overlay** in a high-contrast color, because cut and uncut green can be hard to tell apart. Let players choose the color; PowerWash Simulator offers seven.
 - **Camera shake** and motion toggles, and a field-of-view slider.
 - **Remappable controls**, a hold-or-toggle option for the blade, and the Simple zero-turn controls (see [progression.md](progression.md)).
 - **Text size and UI scale** options, and subtitles for any voice lines.

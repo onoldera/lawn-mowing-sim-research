@@ -27,6 +27,8 @@ Research notes on what to add to a lawn mowing simulator being built in **Unity 
 
 **Effort** is a rough guess for one developer: **S** = an evening or two, **M** = a few days, **L** = a week or more.
 
+**Why these come first:** the most common complaints about similar games are hunting for the last uncut patches, awkward speed control, no saving mid-job, and weather that changes nothing. See [similar-games.md](similar-games.md).
+
 ## Suggested order
 
 1. **Close the job loop** with what's already there (1–3).
